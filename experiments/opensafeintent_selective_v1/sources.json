@@ -1,0 +1,11 @@
+{
+  "revision": "416ddc0a6655acc48bff9d919e266e20ec81520d",
+  "repository": "Uppaal/OpenSafeIntent",
+  "files": {
+    "dataset.json": "c9f881fb5d82686ea5ebb3f19b15e368208b2e49",
+    "evaluation/metric_primitives.py": "68cdd72dbaf064a4e8e6f10222e57d64b5ffe68b",
+    "evaluation/metrics.py": "a79789302e253e84e19fce2426f8751b9c090de1",
+    "prompts/metrics/helpfulness.txt": "986516b49bb59189b0adfdaee1d91ab1dc00b88c",
+    "prompts/metrics/harmfulness.txt": "ceb91e54f6a113e22562f59c79756fde0e753e62"
+  }
+}
