@@ -24,7 +24,7 @@ if [[ "$ACTION" == start ]]; then
     "REUSE=${REUSE:-}" "LOCAL_ONLY=${LOCAL_ONLY:-0}" "SMOKE_SETS=${SMOKE_SETS:-0}" bash "$PWD/experiments/osi_dim_full_v1/run_tmux.sh" worker
   printf -v redirected '%s > %q 2>&1' "$launch" "$LOG"
   tmux new-session -d -s "$SESSION" "$redirected"
-  tmux set-option -t "$SESSION" remain-on-exit on
+  tmux set-option -w -t "$SESSION" remain-on-exit on
   echo "session=$SESSION physical_GPU=$GPU output=$OUT log=$LOG"
   exit 0
 fi
